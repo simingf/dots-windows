@@ -189,7 +189,7 @@ function pbpaste { Get-Clipboard }
 
 # -- Update / upgrade --------------------------------------------------------
 if (Get-Command topgrade -ErrorAction SilentlyContinue) {
-    function up { topgrade -t -y --no-retry }
+    function up { topgrade -t -y --no-ask-retry }
 }
 
 # -- Editors -----------------------------------------------------------------
